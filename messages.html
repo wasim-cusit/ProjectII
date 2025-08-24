@@ -1,0 +1,9 @@
+<!-- messages.html -->
+<div class="messages-container">
+  <h2>Messages</h2>
+  <ul>
+    <li *ngFor="let message of messages">
+      <strong>{{ message.sender }}:</strong> {{ message.text }}
+    </li>
+  </ul>
+</div>
